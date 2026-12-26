@@ -1,2 +1,0 @@
-8cb41ecbcd741d3feedc19b6a4967528ccedd1038991d1a34f00923b08d51df0 *RustDrive-Setup.exe
-6deca4ad8ce9bcf14dc7ad2460893f777d995cef2a8b0a783d4eca20cad94401 *RustDrive-Portable.zip
